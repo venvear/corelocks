@@ -1,0 +1,7 @@
+{
+  "name": "corelocks",
+  "version": "1.0.0",
+  "description": "Queue heavy commands by CPU cores and free memory so several agents can share one machine.",
+  "author": {"name": "venvear"},
+  "license": "Apache-2.0"
+}

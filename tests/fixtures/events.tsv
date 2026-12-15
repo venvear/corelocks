@@ -1,0 +1,20 @@
+2026-12-11 23:30:33	queued	56490	heavy	1	proj/.locks	sh -c echo hi	мест/ядер=16 память≥30%
+2026-12-11 23:30:33	start	56490	heavy	1	proj/.locks	sh -c echo hi	место heavy-56490, ждала 0 с, JOBS=1, pid 56536
+2026-12-11 23:30:33	end	56490	heavy	1	proj/.locks	sh -c echo hi	код 0, шла 0 с, ждала 0 с, ядер взято 0.0, пик памяти - МБ
+2026-12-11 23:30:34	queued	56561	light	-	proj/.locks	true	мест/ядер=4 память≥15%
+2026-12-11 23:30:34	start	56561	light	-	proj/.locks	true	место light-1, ждала 0 с, JOBS=-, pid 56604
+2026-12-11 23:30:34	end	56561	light	-	proj/.locks	true	код 0, шла 0 с, ждала 0 с, ядер взято 0.0, пик памяти - МБ
+2026-12-11 23:31:17	queued	58407	heavy	2	proj/mobile	bash tools/verify_all.sh	мест/ядер=16 память≥30%
+2026-12-11 23:31:17	start	58407	heavy	2	proj/mobile	bash tools/verify_all.sh	место heavy-58407, ждала 0 с, JOBS=2, pid 58452
+2026-12-11 23:31:23	queued	58651	light	-	worktrees/wt-font	python3 design/tools/layout_export.py sand-game	мест/ядер=4 память≥15%
+2026-12-11 23:31:23	start	58651	light	-	worktrees/wt-font	python3 design/tools/layout_export.py sand-game	место light-1, ждала 0 с, JOBS=-, pid 58692
+2026-12-11 23:31:26	end	58651	light	-	worktrees/wt-font	python3 design/tools/layout_export.py sand-game	код 0, шла 3 с, ждала 0 с, ядер взято 1.8, пик памяти 1055 МБ
+2026-12-11 23:31:26	queued	58888	light	-	worktrees/wt-font	python3 design/tools/layout_export.py game-a	мест/ядер=4 память≥15%
+2026-12-11 23:31:26	start	58888	light	-	worktrees/wt-font	python3 design/tools/layout_export.py game-a	место light-1, ждала 0 с, JOBS=-, pid 58929
+2026-12-11 23:31:29	end	58888	light	-	worktrees/wt-font	python3 design/tools/layout_export.py game-a	код 0, шла 3 с, ждала 0 с, ядер взято 2.1, пик памяти 374 МБ
+2026-12-11 23:31:39	queued	59712	heavy	2	worktrees/wt-font	bash tools/verify_all.sh	мест/ядер=16 память≥30%
+2026-12-11 23:31:39	start	59712	heavy	2	worktrees/wt-font	bash tools/verify_all.sh	место heavy-59712, ждала 0 с, JOBS=2, pid 59765
+2026-12-11 23:31:45	queued	60333	heavy	1	worktrees/main-merge	bash tools/verify_game.sh suite:fruits	мест/ядер=16 память≥30%
+2026-12-12 00:02:27	nested	1920	heavy	1	proj/.locks	true	внутри задачи 1920
+2026-12-11 23:38:54	end	93562	light	-	mobile/game-a	godot --headless --path game --import	код 0, шла 6 с, ждала 1 с, ядер взято 0.5, пик памяти 878 МБ
+2026-12-11 23:41:29	end	99624	heavy	1	worktrees/main-merge	bash tools/verify_game.sh suite:states	код 0, шла 46 с, ждала 1 с, ядер взято 1.0, пик памяти 1133 МБ

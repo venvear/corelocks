@@ -1,0 +1,5 @@
++-o AGXAcceleratorG17X  <class AGXAcceleratorG17X, registered, matched, active>
+    {
+      "IOMatchedAtBoot" = Yes
+      "PerformanceStatistics" = {"In use system memory (driver)"=0,"Alloc system memory"=3661447168,"Tiler Utilization %"=27,"recoveryCount"=0,"lastRecoveryTime"=0,"Renderer Utilization %"=57,"TiledSceneBytes"=1114112,"Device Utilization %"=57,"SplitSceneCount"=0,"Allocated PB Size"=85983232,"In use system memory"=970915840}
+    }

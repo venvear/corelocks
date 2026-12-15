@@ -1,0 +1,12 @@
+{
+  "name": "corelocks",
+  "description": "corelocks: a weighted CPU-core and memory queue for heavy commands",
+  "owner": {"name": "venvear"},
+  "plugins": [
+    {
+      "name": "corelocks",
+      "source": "./plugin",
+      "description": "Queue heavy commands by CPU cores and free memory; reminds the agent to use corelocks."
+    }
+  ]
+}

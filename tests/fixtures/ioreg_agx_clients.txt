@@ -1,0 +1,43 @@
++-o AGXDeviceUserClient  <class AGXDeviceUserClient, active>
+    {
+      "AppUsage" = ({"API"="Metal","lastSubmittedTime"=171278243525541,"accumulatedGPUTime"=12917365333625},{"API"="Metal","lastSubmittedTime"=20930735282708,"accumulatedGPUTime"=9292166})
+      "IOUserClientCreator" = "pid 424, WindowServer"
+      "CommandQueueCount" = 2
+      "CommandQueueCountMax" = 2
+    }
+    
+
++-o AGXDeviceUserClient  <class AGXDeviceUserClient, active>
+    {
+      "AppUsage" = ({"API"="Metal","lastSubmittedTime"=171278243525541,"accumulatedGPUTime"=12917365333625},{"API"="Metal","lastSubmittedTime"=20930735282708,"accumulatedGPUTime"=9292166})
+      "IOUserClientCreator" = "pid 424, WindowServer"
+      "CommandQueueCount" = 2
+      "CommandQueueCountMax" = 2
+    }
+    
+
++-o AGXDeviceUserClient  <class AGXDeviceUserClient, active>
+    {
+      "AppUsage" = ({"API"="Metal","lastSubmittedTime"=170885106542500,"accumulatedGPUTime"=2530171500})
+      "IOUserClientCreator" = "pid 718, ControlCenter"
+      "CommandQueueCount" = 1
+      "CommandQueueCountMax" = 1
+    }
+    
+
++-o AGXDeviceUserClient  <class AGXDeviceUserClient, active>
+    {
+      "AppUsage" = ({"API"="Metal","lastSubmittedTime"=164586525488083,"accumulatedGPUTime"=3417750})
+      "IOUserClientCreator" = "pid 768, Siri AI"
+      "CommandQueueCount" = 1
+      "CommandQueueCountMax" = 3
+    }
+    
+
++-o AGXDeviceUserClient  <class AGXDeviceUserClient, active>
+    {
+      "AppUsage" = ()
+      "IOUserClientCreator" = "pid 424, WindowServer"
+    }
+    
+

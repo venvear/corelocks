@@ -1,0 +1,19 @@
+2026-12-10 18:26:13	light-1	1	0	0	-	proj/.locks	true
+2026-12-10 18:26:13	heavy-1	0	0	0	16	proj/.locks	sh -c echo JOBS=$JOBS
+2026-12-10 18:26:23	heavy-1	0	6	0	16	proj/.locks	sleep 6
+2026-12-10 19:07:08	light-1	1	0	0	-	proj/.locks	true
+2026-12-10 19:18:44	light-1	0	6	0	-	mobile/game-a	timeout 900 godot --headless --path game -- --bot-run --speed=100 --chapter=1 --profile=full --seed=1 --bot-strategy=default
+2026-12-10 19:18:47	light-1	0	3	0	-	mobile/game-a	timeout 900 godot --headless --path game -- --bot-run --speed=100 --chapter=5 --profile=full --seed=1 --bot-strategy=default
+2026-12-11 23:04:18	heavy-90880	0	0	0	1	proj/.locks	sh -c echo "CORES=$CORES JOBS=$JOBS"	1	0.0
+2026-12-11 23:04:34	heavy-91287	0	14	0	2	worktrees/wt-pax	bash build/qa/android_local.sh suite:fruits debug	2	0.7
+2026-12-11 23:04:51	heavy-92586	0	17	0	2	worktrees/wt-pax	bash build/qa/android_local.sh suite:fruits debug	2	0.8
+2026-12-11 23:05:34	heavy-92990	0	54	1	2	worktrees/main-merge	bash tools/shots.sh suite:states check --full	2	1.6
+2026-12-11 23:05:39	heavy-2	33	57	1	13	worktrees/wt-69	bash tools/shots.sh suite:states check --full	-	1.6
+2026-12-11 23:30:33	heavy-56490	0	0	0	1	proj/.locks	sh -c echo hi	1	0.0	-
+2026-12-11 23:30:34	light-1	0	0	0	-	proj/.locks	true	-	0.0	-
+2026-12-11 23:33:15	heavy-62713	0	70	1	2	worktrees/wt-pax	bash tools/shots.sh suite:fruits check --full	2	1.5	2138
+2026-12-11 23:34:24	heavy-66308	0	69	1	2	worktrees/wt-pax	bash tools/shots.sh suite:fruits check --full	2	1.5	2493
+2026-12-11 23:30:33	heavy-56490	0	0	0	1	proj/.locks	sh -c echo hi	1	0.0	-
+2026-12-11 23:30:34	light-1	0	0	0	-	proj/.locks	true	-	0.0	-
+2026-12-11 23:32:55	heavy-60333	0	70	0	1	worktrees/main-merge	bash tools/verify_game.sh suite:fruits	1	1.0	1275
+2026-12-11 23:33:15	heavy-62713	0	70	1	2	worktrees/wt-pax	bash tools/shots.sh suite:fruits check --full	2	1.5	2138

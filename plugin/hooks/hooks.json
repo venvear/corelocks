@@ -1,0 +1,17 @@
+{
+  "description": "Point the agent to the corelocks queue when a Bash command looks heavy",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "command -v corelocks >/dev/null 2>&1 && corelocks hook claude-code || true",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
